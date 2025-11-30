@@ -1,0 +1,10 @@
+
+fastapi
+pydantic
+uvicorn
+prometheus-client
+scikit-learn
+pandas
+joblib
+python-multipart
+rich
