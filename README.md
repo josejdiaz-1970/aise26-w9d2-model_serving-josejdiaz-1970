@@ -150,7 +150,7 @@ Printed summary:
 
     Run the container:
 
-        docker run -p 8000:8000 model-server:v1 .
+        docker run -p 8000:8000 model-server:v1
 
     Test insider Docker:
 
